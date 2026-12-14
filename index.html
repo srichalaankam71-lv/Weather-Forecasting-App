@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weatherly | Weather Forecast</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="default-weather">
+
+    <div class="background-animation"></div>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo">
+                <span>✦</span> WEATHERLY
+            </div>
+
+            <div class="unit-toggle">
+                <button id="celsiusBtn" class="active">°C</button>
+                <button id="fahrenheitBtn">°F</button>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <section class="welcome">
+
+            <p class="eyebrow">YOUR PERSONAL WEATHER GUIDE</p>
+
+            <h1>Weather Forecast</h1>
+
+            <p>Explore the weather, wherever you are.</p>
+
+        </section>
+
+
+        <!-- SEARCH -->
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search for a city..."
+                autocomplete="off"
+            >
+
+            <button id="searchBtn">
+                Search <span>→</span>
+            </button>
+
+        </section>
+
+        <p id="statusMessage" class="status-message"></p>
+
+
+        <!-- CURRENT WEATHER -->
+        <section class="weather-card">
+
+            <div class="weather-top">
+
+                <div>
+                    <p class="location-label">CURRENT LOCATION</p>
+
+                    <h2 id="cityName">Your City</h2>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">
+                    🌤️
+                </div>
+
+            </div>
+
+
+            <div class="temperature-section">
+
+                <h1 id="temperature">--°C</h1>
+
+                <p id="description">Search a city to see its weather</p>
+
+            </div>
+
+
+            <!-- WEATHER DETAILS -->
+            <div class="weather-details">
+
+                <div class="detail">
+
+                    <span>💧</span>
+
+                    <p>Humidity</p>
+
+                    <h3 id="humidity">--%</h3>
+
+                </div>
+
+
+                <div class="detail">
+
+                    <span>💨</span>
+
+                    <p>Wind Speed</p>
+
+                    <h3 id="windSpeed">-- km/h</h3>
+
+                </div>
+
+
+                <div class="detail">
+
+                    <span>🌡️</span>
+
+                    <p>Feels Like</p>
+
+                    <h3 id="feelsLike">--°C</h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FIVE DAY FORECAST -->
+        <section class="forecast-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">PLAN AHEAD</p>
+                    <h2>5-Day Forecast</h2>
+                </div>
+
+                <span class="forecast-label">UPCOMING WEATHER</span>
+
+            </div>
+
+
+            <div id="forecastContainer" class="forecast-container">
+
+                <p class="forecast-placeholder">
+                    Search for a city to view its forecast.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>Made with <span>♥</span> by Weatherly</p>
+
+            <p>Weather data powered by Open-Meteo</p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
